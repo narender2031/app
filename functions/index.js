@@ -1,5 +1,6 @@
 var functions = require('firebase-functions');
 
+console.log("asdsa");
 // // Start writing Firebase Functions
 // // https://firebase.google.com/functions/write-firebase-functions
 //
